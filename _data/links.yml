@@ -29,7 +29,7 @@
 
 - label: Elsewhere
   items:
-    - { name: "What Happened When I Stopped Running from My Pain", url: "https://tinybuddha.com/blog/what-happened-when-i-stopped-running-from-my-pain/" }
+    - { name: "What Happened When I Stopped Running from My Pain", url: "https://tinybuddha.com/blog/what-happened-when-i-stopped-running-from-my-pain/", note: Tiny Buddha }
     - { name: "Salt: analog photography in Yerevan", url: "https://evnreport.com/lifestyle/salt-analog-photography-in-yerevan/", note: EVN Report }
     - { name: Gift ideas, url: "https://www.amazon.com/hz/wishlist/ls/2CRTQH1CXKYBJ?ref_=wl_share&viewType=grid", note: wishlist }
 

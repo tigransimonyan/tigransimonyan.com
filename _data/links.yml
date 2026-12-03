@@ -16,6 +16,8 @@
     - { name: Vienna, url: "https://analog.am/c/898292144343581236", note: "2025" }
     - { name: Dubrovnik, url: "https://analog.am/c/888560952011085752", note: "2025" }
     - { name: Rome, url: "https://analog.am/c/852519584180510357", note: "2025" }
+    - { name: Georgia, url: "https://analog.am/c/1034229005062212395", note: "2025" }
+    - { name: Georgia, url: "https://analog.am/c/1034231349131221810", note: "2024" }
 
 - label: Built
   items:

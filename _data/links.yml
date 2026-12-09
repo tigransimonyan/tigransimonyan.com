@@ -22,6 +22,7 @@
 - label: Built
   items:
     - { name: Choose Like Buddha, url: "https://chooselikebuddha.com/", note: new }
+    - { name: AI Website Builder, url: "https://builder.name.am", note: new }
     - { name: analog.am, url: "https://analog.am" }
     - { name: outage.am, url: "https://outage.am" }
     - { name: joinrave.com, url: "https://joinrave.com" }
